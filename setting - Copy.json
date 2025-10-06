@@ -1,0 +1,45 @@
+{
+  "bot-account": {
+    "username": "AFKBot",
+    "password": "",
+    "type": "mojang"
+  },
+
+  "server": {
+    "ip": "Vansh2041.aternos.me",
+    "port": 45423,
+    "version": "1.18.2"
+  },
+
+  "position": {
+    "enabled": false,
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+
+  "utils": {
+    "auto-auth": {
+      "enabled": true,
+      "password": "yassinehzz" 
+    }, 
+
+    "anti-afk": {
+      "enabled": true,
+      "sneak": false
+    },
+
+    "chat-messages": {
+      "enabled": false,
+      "repeat": true,
+      "repeat-delay": 60,
+
+      "messages": [
+      ]
+    },
+
+    "chat-log": false,
+    "auto-reconnect": true,
+    "auto-reconnect-delay": 1000
+  }
+}
